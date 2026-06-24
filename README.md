@@ -4,7 +4,7 @@
 #### If my content has added any value to your work, please consider giving it a :star: and/or share on your professional social networks. Thank you!
 #### Other useful lists that I am maintaining [lists link](https://github.com/mvarga1989#community-lists-that-i-am-maintaining)
 
-**Please note that some of the websites focus only on the #geospatial domain (#geodesy, #geomatics, #GIS, land surveying, #mapping) and on german-speaking countries.**
+**Please note that some of the websites focus only on the #geospatial domain (#geodesy, #geomatics, #GIS, land surveying, #mapping) and on german-speaking countries, especially Switzerland.**
 
 ## Table of contents
 
@@ -34,19 +34,20 @@
 - [Arbeit Schweiz](https://www.arbeit.swiss/secoalv/de/home.html)
 - [Indeed.ch](www.indeed.ch)
 - [Ingenieur-job.ch](https://ingenieur-job.ch/)
-
 - [Jobs.ch](www.jobs.ch)
 - [Job Channel.ch](https://www.jobchannel.ch/)
 - [Job-Room](https://www.job-room.ch/home/job-seeker)
 - [JobWinner](https://jobwinner.ch/de)
 - [Job Scout 25](https://www.jobscout24.ch/)
 - [Monster](https://www.monster.ch/de/)
+- [Rocken](https://rocken.jobs/)
 - [MyJob](https://www.myjob.ch)
 - [Publicjobs.ch](https://www.publicjobs.ch/)
 - [Smart Recruiters](https://jobs.smartrecruiters.com/)
 - [Stellen-Zuerich.ch](https://www.stellen-zuerich.ch/)
 
 ## Job portals: Academic positions
+
 - [Academic positions](https://academicpositions.com/)
 - [Academics.de](https://www.academics.de/)
 - [Geodäsie (DGK)](https://dgk.badw.de/stellenangebote.html)
@@ -68,6 +69,7 @@
 - [Geomatik Stellenportal of FHNW](https://www.fhnw.ch/de/die-fhnw/hochschulen/architektur-bau-geomatik/institute/institut-geomatik/geomatik-stellenportal/)
 - [Geomatik-Schweiz](https://geomatik.ch/stellen-2/)
 - [GeoJobs Die Stellenbörse für alle Geobranchen](https://www.geobranchen.de/geojobs/)
+- [Department of Geography](https://www.geo.uzh.ch/en/services/open-positions.html)
 - [IGS Schweiz](https://www.igs-ch.ch/de/ueber-uns/igs-bueros.html)
 - [Geomatik Alumni](https://www.geomatik-alumni.ch/)
 - [GeoSearch Inc.](www.geosearch.com)
@@ -77,6 +79,7 @@
 
 
 ## Institutions
+
 - [ABB](https://careers.abb/dach/de/home)
 - [Agroscope](https://www.agroscope.admin.ch/agroscope/en/home/about-us/vacancies.html)
 - [Astronomical Institute, University of Bern](https://www.aiub.unibe.ch/about_us/jobs/index_eng.html)
@@ -86,7 +89,8 @@
 
 ## Companies
 
-- [Afry Schweiz AG]
+- [Afry Schweiz AG](https://afry.com/en/join-us/available-jobs)
+- [BKW](https://jobs.bkw.com/)
 - [Amberg Engineering](https://ambergengineering.com/career-loga)
 - [Emch Berger Gruppe](https://www.emchberger.ch/de/jobs?division=76)
 - [EBP](https://www.ebp.global/ch-de/career/stellenangebote)
@@ -107,7 +111,12 @@
 - [Willers](https://willers.ch/jobs/)
 - [Itten Brechbuehl](https://www.ittenbrechbuehl.ch/de/)
 
-## Cities and cantons
+## Recruiting Companies
+
+- [Rocken AG](https://rocken.ch/)
+
+## Cities and cantons  
+
 - [City of Zürich I](https://www.stadt-zuerich.ch/content/portal/de/index/jobs/offene_stellen.html)
 - [City of Zürich II](https://www.stadt-zuerich.ch/ted/de/index/geoz/ueber-uns/jobs-geoz.html)
 - [Kanton Zürich](https://live.solique.ch/KTZH/de/#/)
@@ -119,6 +128,9 @@
 - [University Zürich](https://www.uzh.ch/de/explore/work/jobs)
 - [University Bern](https://www.karriere.unibe.ch/stellen/stellenportal/index_ger.html)
 - [University Basel](https://www.unibas.ch/de/Arbeiten-an-der-Universitaet-Basel/Offene-Stellen.html)
+- [HWZ, Center for Smart Building Real Estate](https://fh-hwz.ch/de)
+- [Berner Fachhochschule BFH](https://www.linkedin.com/school/berner-fachhochschule-bfh/)
+
 
 ## Freelance
 
@@ -127,8 +139,16 @@
 
 ## Events
 
-- [ETHzürich job and company fairs](https://ethz.ch/students/en/careers/Startseite_CareerCenter/CareerEvents_Networking/Firmen_Messen.html)
+- [ETH Zürich job and company fairs](https://ethz.ch/students/en/careers/Startseite_CareerCenter/CareerEvents_Networking/Firmen_Messen.html)
 - [ETH Zürich career events](https://ethcareer.ch/en/events/)
+
+## Google search
+
+- geomatikingenieur after:2026-04-01
+- site:linkedin.com (Geomatikingenieur or Geomatik) (Stelle OR Job) (Zürich OR ZH)
+
+- geomatikingenieur site:jobs.ch OR site:jobup.ch OR site:linkedin.com OR site:indeed.ch after:2026-04-01
+
 
 ## Other links
 - [AutoGeoJobs A bi-weekly auto-generated newsletter for jobs in the geospatial industry](https://github.com/dchirst/autogeojobs)
