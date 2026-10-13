@@ -89,27 +89,28 @@
 
 ## Companies
 
+
 - [Afry Schweiz AG](https://afry.com/en/join-us/available-jobs)
-- [BKW](https://jobs.bkw.com/)
 - [Amberg Engineering](https://ambergengineering.com/career-loga)
+- [Axpo](https://careers.axpo.com/#jobs)
+- [Anliker](https://www.anliker.ch/stellen)
+- [Basler und Hoffman](https://www.baslerhofmann.ch/)
+- [BKW](https://jobs.bkw.com/)
+- Caprez Inigenieure AG
+- [CKW](https://www.ckw.ch/)
 - [Emch Berger Gruppe](https://www.emchberger.ch/de/jobs?division=76)
 - [EBP](https://www.ebp.global/ch-de/career/stellenangebote)
+- Gruner
 - [Hexagon](https://hexagon.com/company/careers/job-listings#jl_country=Switzerland&nearme=1)
+- [Itten Brechbuehl](https://www.ittenbrechbuehl.ch/de/)
 - [Leica](https://leica-geosystems.com/de-de/about-us/careers/job-openings)
-- [Anliker](https://www.anliker.ch/stellen)
+- Lombardi Engineering
 - [Marti](https://www.marti.com/ch_de/jobs-und-karriere/)
 - [MEB group](https://meb.abacuscity.ch/de/jobportal)
+- [Halter](https://jobs.halter.ch/?lang=en&f=20%3A1432271%2C1432272%2C1432273%2C1432274)
 - Eberhard
-- Gruner
-- Caprez Inigenieure AG
 - [Kissling + Zbinden AG](https://www.kzag.ch/karriere/offene-stellen/)
-- Gruner
-- Basler and Hoffman
-- Lombardi Engineering
-- [EBP](https://www.ebp.global/ch-de)
-- [Basler und Hoffman](https://www.baslerhofmann.ch/)
 - [Willers](https://willers.ch/jobs/)
-- [Itten Brechbuehl](https://www.ittenbrechbuehl.ch/de/)
 
 ## Recruiting Companies
 
@@ -141,14 +142,6 @@
 
 - [ETH Zürich job and company fairs](https://ethz.ch/students/en/careers/Startseite_CareerCenter/CareerEvents_Networking/Firmen_Messen.html)
 - [ETH Zürich career events](https://ethcareer.ch/en/events/)
-
-## Google search
-
-- geomatikingenieur after:2026-04-01
-- site:linkedin.com (Geomatikingenieur or Geomatik) (Stelle OR Job) (Zürich OR ZH)
-
-- geomatikingenieur site:jobs.ch OR site:jobup.ch OR site:linkedin.com OR site:indeed.ch after:2026-04-01
-
 
 ## Other links
 - [AutoGeoJobs A bi-weekly auto-generated newsletter for jobs in the geospatial industry](https://github.com/dchirst/autogeojobs)
