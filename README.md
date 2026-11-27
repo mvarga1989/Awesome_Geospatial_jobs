@@ -12,6 +12,7 @@
   
 * [Events](#events)
 * [Job portals: worldwide](#job-portals-worldwide)
+* [Job portals: geospatial, worldwide](#job-portals-geospatial-worldwide)
 * [Job portals: Switzerland](#job-portals-switzerland)
 * [Job portals: Academic positions](#job-portals-academic-positions)
 * [Institutions and companies](#institutions-and-companies)
@@ -24,17 +25,24 @@
 - [LinkedIn](https://www.linkedin.com/jobs/)
 - [Xing](https://www.xing.com/)
 
+## Job portals: geospatial, worldwide
+- [GIS Jobs Clearinghouse](https://www.gjc.org/)
+- [Geoawesome Geospatial Job Portal](https://geoawesome.com/our-geospatial-job-portal-explained/)
+- [Geospatial Jobs newsletter (weekly, Substack)](https://geospatial.substack.com/)
+- [GoGeomatics jobs (Canada)](https://gogeomatics.ca/)
+- [Esri Community – GIS Jobs](https://community.esri.com/en/group/128-gis-jobs)
+
 ## Job portals: Switzerland (all jobs)
 - [List of job portals](https://www.jobagent.ch/ratgeber-tools/relevante-jobboersen-schweiz)
 
-- [Jobagent.ch](www.jobagent.ch)
+- [Jobagent.ch](https://www.jobagent.ch/)
 - [workpool-jobs](https://www.workpool-jobs.ch/)
 - [100000jobs](https://www.100000jobs.ch/)
 - [Job Portal Swiss Confederation](https://www.stelle.admin.ch/stelle/de/home/stellen/stellenangebot.html)
 - [Arbeit Schweiz](https://www.arbeit.swiss/secoalv/de/home.html)
-- [Indeed.ch](www.indeed.ch)
+- [Indeed.ch](https://www.indeed.ch/)
 - [Ingenieur-job.ch](https://ingenieur-job.ch/)
-- [Jobs.ch](www.jobs.ch)
+- [Jobs.ch](https://www.jobs.ch/)
 - [Job Channel.ch](https://www.jobchannel.ch/)
 - [Job-Room](https://www.job-room.ch/home/job-seeker)
 - [JobWinner](https://jobwinner.ch/de)
@@ -72,7 +80,7 @@
 - [Department of Geography](https://www.geo.uzh.ch/en/services/open-positions.html)
 - [IGS Schweiz](https://www.igs-ch.ch/de/ueber-uns/igs-bueros.html)
 - [Geomatik Alumni](https://www.geomatik-alumni.ch/)
-- [GeoSearch Inc.](www.geosearch.com)
+- [GeoSearch Inc.](https://www.geosearch.com/)
 - [International Society for Photogrammetry and Remote Sensing Job opportunities](https://www.isprs.org/job_opportunities/default.aspx)
 - [Spatial Analysis online](https://spatialanalysisonline.com/jobs.html)
 - [Swiss Engineering](https://www.swissengineering.ch/stellenportal)
@@ -83,6 +91,8 @@
 - [ABB](https://careers.abb/dach/de/home)
 - [Agroscope](https://www.agroscope.admin.ch/agroscope/en/home/about-us/vacancies.html)
 - [Astronomical Institute, University of Bern](https://www.aiub.unibe.ch/about_us/jobs/index_eng.html)
+- [ESA – European Space Agency careers](https://www.esa.int/About_Us/Careers_at_ESA)
+- [EUMETSAT vacancies](https://www.eumetsat.int/vacancies)
 - [Ruag](https://www.ruag.ch/en/working-us/job-portal)
 - [Swisstopo](https://www.swisstopo.admin.ch/de/swisstopo/stellenangebote.html)
 - [Swiss-arc.ch](https://jobs.swiss-arc.ch/de/)
@@ -96,7 +106,7 @@
 - [Anliker](https://www.anliker.ch/stellen)
 - [Basler und Hoffman](https://www.baslerhofmann.ch/)
 - [BKW](https://jobs.bkw.com/)
-- Caprez Inigenieure AG
+- Caprez Ingenieure AG
 - [CKW](https://www.ckw.ch/)
 - [Emch Berger Gruppe](https://www.emchberger.ch/de/jobs?division=76)
 - [EBP](https://www.ebp.global/ch-de/career/stellenangebote)
